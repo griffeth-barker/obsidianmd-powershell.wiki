@@ -7,14 +7,16 @@ Invoke-WebRequest -Uri "https://github.com/gbarker/obsidianmd-powershell/archive
 Expand-Archive -Path "$env:USERPROFILE\Downloads\obsidianmd-powershell-0.1.0.zip" -DestinationPath "$env:USERPROFILE\Documents\WindowsPowerShell\Modules\obsidianmd-powershell"
 ```
 
-At the first release of the module, it will be published to the PowerShell Gallery for easier installation.
+At the first release of the module, I hope to publish it to the PowerShell Gallery for easier installation.
 
 ## Importing the Module
 Once you've obtained the module, you can import it into your PowerShell session:
 
 ```PowerShell
 Import-Module obsidianmd-powershell
+# OR
+Import-Module -Name "$env:USERPROFILE\Documents\WindowsPowerShell\Modules\obsidianmd-powershell"
 ```
 
 ## Next Steps
-Check out Interacting with your Vault.
+Check out [Interacting with your Vault](https://github.com/griffeth-barker/obsidianmd-powershell/wiki/Interacting-with-your-Vault).
