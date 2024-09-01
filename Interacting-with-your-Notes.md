@@ -1,5 +1,5 @@
 ## Append-OMDVaultNoteContent  
-This cmdlet appends conent to an existing note in your Obsidian vault.  
+This function appends content to an existing note in your Obsidian vault.  
   
 ### Parameters  
 `-Name` : A string containing the name of the note to which you'd like to append content.  
@@ -24,7 +24,7 @@ Append-OMDVaultNote -Name 'How to create a new note' -Content 'This is some cont
 ```
   
 ## Get-OMDVaultNoteContent  
-Gets the content of the specified note from your Obsidian vault.  
+This function gets the content of the specified note from your Obsidian vault.  
   
 ### Parameters  
 `-Name` : A string containing the name of the note of which you'd like to get the content.  
