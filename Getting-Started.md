@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installation Methods
 Presently, the module's `.zip` archive can manually downloaded and imported into your PowerShell session.
 
